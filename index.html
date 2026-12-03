@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dyna Immobilier, agence immobilière à Yaoundé. Découvrez nos biens immobiliers.">
+  <title>Dyna Immobilier — Agence immobilière à Yaoundé</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="accueil">
+      <header class="navbar">
+        <a class="brand" href="#accueil" aria-label="Dyna Immobilier, accueil">
+          <span class="brand-mark" aria-hidden="true">⌂</span>
+          <span class="brand-copy">
+            <strong>Dyna Immobilier</strong>
+            <small>AGENCE IMMOBILIÈRE</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" aria-label="Navigation principale">
+          <a href="#accueil">Accueil</a>
+          <a href="#biens">Nos biens</a>
+          <a href="#categories">Catégories <span class="chevron">⌄</span></a>
+          <a href="#apropos">À propos</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-cta" href="#biens">Voir les biens</a>
+        </nav>
+      </header>
+
+      <div class="hero-content">
+        <p class="eyebrow">VOTRE PARTENAIRE IMMOBILIER</p>
+        <h1>Dyna Immobilier,<br>Agence<br>Immobilière, à <span>Yaoundé</span></h1>
+        <p class="hero-description">
+          Agence agréée par le Ministère de l’Habitat, à Yaoundé depuis 1985<br class="desktop-only">
+          Achat, vente et location de biens immobiliers
+        </p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#biens">Voir nos biens <span>→</span></a>
+          <a class="button button-glass" href="#apropos">Découvrir l’agence</a>
+        </div>
+      </div>
+
+      <form class="property-search" id="propertySearch">
+        <label class="search-field">
+          <span>City Street</span>
+          <select name="city" aria-label="Ville">
+            <option value="Yaoundé">Yaoundé</option>
+            <option value="Douala">Douala</option>
+            <option value="Kribi">Kribi</option>
+          </select>
+        </label>
+        <label class="search-field">
+          <span>Typology of rent</span>
+          <select name="type" aria-label="Type de bien">
+            <option value="Villa">Villa</option>
+            <option value="Appartement">Appartement</option>
+            <option value="Bureau">Bureau</option>
+            <option value="Terrain">Terrain</option>
+          </select>
+        </label>
+        <label class="search-field price-field">
+          <span>Price</span>
+          <input type="text" name="price" inputmode="numeric" placeholder="128390293" aria-label="Budget maximum">
+        </label>
+        <button class="search-button" type="submit">
+          <span class="search-icon" aria-hidden="true"></span> Search
+        </button>
+      </form>
+    </section>
+
+    <!-- NOS BIENS SECTION -->
+    <section class="properties-section" id="biens">
+      <div class="section-heading">
+        <span class="heading-line"></span>
+        <h2>NOS BIENS</h2>
+      </div>
+
+      <div class="properties-container">
+        <div class="properties-track" id="propertiesTrack">
+
+          <!-- PROPERTY 01 -->
+          <article class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85"
+                alt="Villa R+1 à Nyom"
+                loading="lazy"
+              >
+              <span class="property-status">Vente</span>
+              <button class="property-favorite" type="button" aria-label="Ajouter Villa R+1 aux favoris">♡</button>
+            </div>
+            <div class="property-info">
+              <div class="property-title-row">
+                <h3>Villa R+1</h3>
+                <span class="property-reference">Réf. 0081</span>
+              </div>
+              <p class="property-location"><span class="location-pin" aria-hidden="true"></span>Nyom, Yaoundé</p>
+              <div class="property-footer">
+                <span class="property-price">300 000 000 <small>XAF</small></span>
+                <a href="#" class="property-button">Voir plus <span>→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROPERTY 02 -->
+          <article class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
+                alt="Deux villas R+1 à Etoa Meki"
+                loading="lazy"
+              >
+              <span class="property-status">Vente</span>
+              <button class="property-favorite" type="button" aria-label="Ajouter Deux villas R+1 aux favoris">♡</button>
+            </div>
+            <div class="property-info">
+              <div class="property-title-row">
+                <h3>Deux villas R+1</h3>
+                <span class="property-reference">Réf. 0077</span>
+              </div>
+              <p class="property-location"><span class="location-pin" aria-hidden="true"></span>Etoa Meki, Yaoundé</p>
+              <div class="property-footer">
+                <span class="property-price">220 000 000 <small>XAF</small></span>
+                <a href="#" class="property-button">Voir plus <span>→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROPERTY 03 -->
+          <article class="property-card">
+            <div class="property-image">
+              <img
+                src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1000&q=85"
+                alt="Villa plain-pied à Kribi"
+                loading="lazy"
+              >
+              <span class="property-status">Vente</span>
+              <button class="property-favorite" type="button" aria-label="Ajouter Villa plain-pied aux favoris">♡</button>
+            </div>
+            <div class="property-info">
+              <div class="property-title-row">
+                <h3>Villa plain-pied</h3>
+                <span class="property-reference">Réf. 021/08/03-24</span>
+              </div>
+              <p class="property-location"><span class="location-pin" aria-hidden="true"></span>Kribi</p>
+              <div class="property-footer">
+                <span class="property-price">95 000 000 <small>FCFA</small></span>
+                <a href="#" class="property-button">Voir plus <span>→</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="properties-pagination" id="propertiesPagination" aria-label="Navigation des biens">
+        <button class="pagination-dot active" type="button" aria-label="Afficher le bien 1" aria-current="true"></button>
+        <button class="pagination-dot" type="button" aria-label="Afficher le bien 2"></button>
+        <button class="pagination-dot" type="button" aria-label="Afficher le bien 3"></button>
+      </div>
+
+      <div class="properties-bottom-line"></div>
+    </section>
+    <!-- NOS CATÉGORIES SECTION -->
+    <section class="categories-section" id="categories" aria-labelledby="categories-title">
+      <div class="categories-background" aria-hidden="true"></div>
+      <div class="categories-overlay" aria-hidden="true"></div>
+
+      <div class="categories-heading">
+        <h2 id="categories-title">NOS CATÉGORIES</h2>
+      </div>
+
+      <div class="categories-grid">
+        <a class="category-card" href="#biens">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=85" alt="Immeuble d'appartements modernes" loading="lazy">
+          </div>
+          <div class="category-info">
+            <h3>Appartements</h3>
+            <p>Modern apartment buildings.</p>
+          </div>
+        </a>
+
+        <a class="category-card" href="#biens">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=85" alt="Clés et porte-clés en forme de maison" loading="lazy">
+          </div>
+          <div class="category-info">
+            <h3>Bonnes affaires</h3>
+            <p>House keys and property opportunities.</p>
+          </div>
+        </a>
+
+        <a class="category-card" href="#biens">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=85" alt="Bureau professionnel moderne" loading="lazy">
+          </div>
+          <div class="category-info">
+            <h3>Bureaux</h3>
+            <p>Professional office interiors.</p>
+          </div>
+        </a>
+
+        <a class="category-card" href="#biens">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=85" alt="Plage tropicale de Kribi" loading="lazy">
+          </div>
+          <div class="category-info">
+            <h3>Kribi</h3>
+            <p>Tropical beach and coastal properties.</p>
+          </div>
+        </a>
+
+        <a class="category-card" href="#biens">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Salon d'un appartement meublé" loading="lazy">
+          </div>
+          <div class="category-info">
+            <h3>Meublés</h3>
+            <p>Furnished apartment interiors.</p>
+          </div>
+        </a>
+
+        <a class="category-card" href="#biens">
+          <div class="category-image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Villa contemporaine avec piscine" loading="lazy">
+          </div>
+          <div class="category-info">
+            <h3>Villas</h3>
+            <p>Luxury residential villas.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+    <!-- À PROPOS DE NOUS SECTION -->
+    <section class="about-section" id="apropos" aria-labelledby="about-title">
+      <div class="about-heading">
+        <span class="about-heading-line" aria-hidden="true"></span>
+        <h2 id="about-title">À PROPOS DE NOUS</h2>
+      </div>
+
+      <div class="about-hero">
+        <div class="about-background" aria-hidden="true"></div>
+        <div class="about-shade" aria-hidden="true"></div>
+
+        <div class="about-copy">
+          <h2>Dyna Immobilier</h2>
+          <p class="about-intro">Votre agence immobilière de confiance à Yaoundé</p>
+
+          <p class="about-description">
+            Dyna Immobilier est une agence immobilière agréée par le Ministère
+            de l’Habitat, basée à Yaoundé (Cameroun) depuis 1985. Nous accompagnons
+            particuliers et professionnels dans l’achat, la vente et la location
+            de biens immobiliers, avec sérieux, expertise et transparence.
+          </p>
+
+          <a class="about-button" href="#biens">
+            Découvrir nos biens <span aria-hidden="true">⟶</span>
+          </a>
+        </div>
+
+        <div class="about-person">
+          <img
+            src="assets/img/dian.png"
+            alt="Portrait de la représentante de Dyna Immobilier"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="about-person-label">
+          <strong>Dyna Atangana</strong>
+          <span>Représentante de<br>l’agence Dyna Immobilier.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTRE HISTOIRE SECTION -->
+    <section class="history-section" id="notre-histoire" aria-labelledby="history-title">
+      <header class="history-heading">
+        <span class="history-heading-line" aria-hidden="true"></span>
+        <h2 id="history-title">NOTRE HISTOIRE</h2>
+      </header>
+
+      <div class="history-content">
+        <article class="history-block">
+          <h3>Une expertise immobilière<br>depuis 1985</h3>
+          <p>
+            Depuis plus de 35 ans, Dyna Immobilier s’impose comme un acteur
+            de référence du marché immobilier à Yaoundé. Notre mission :
+            vous aider à trouver le bien qui correspond à vos besoins,
+            dans les meilleures conditions.
+          </p>
+        </article>
+
+        <span class="history-divider" aria-hidden="true"></span>
+
+        <article class="history-block">
+          <h3>Agence agréée par le<br>Ministère de l’Habitat</h3>
+          <p>
+            Dyna Immobilier est une agence immobilière officiellement agréée
+            par le Ministère de l’Habitat du Cameroun, garantissant la fiabilité
+            et la conformité de toutes nos transactions.
+          </p>
+        </article>
+      </div>
+
+      <div class="history-services">
+        <article class="history-service">
+          <h4>Appartements</h4>
+          <p>Logements modernes et fonctionnels.</p>
+        </article>
+        <article class="history-service">
+          <h4>Bonnes affaires</h4>
+          <p>Les meilleures opportunités du moment.</p>
+        </article>
+        <article class="history-service">
+          <h4>Bureaux</h4>
+          <p>Espaces professionnels à louer ou à vendre.</p>
+        </article>
+        <article class="history-service">
+          <h4>Villas</h4>
+          <p>Résidences de standing et cadre de vie privilégié.</p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <header class="contact-heading">
+        <span class="contact-heading-line" aria-hidden="true"></span>
+        <h2 id="contact-title">CONTACT</h2>
+      </header>
+
+      <div class="contact-layout">
+        <div class="contact-left">
+          <div class="contact-intro">
+            <h3>Nous contacter</h3>
+            <p>
+              Une question, une demande<br class="contact-desktop-break">
+              d'information ou un projet<br class="contact-desktop-break">
+              immobilier ?<br>
+              Notre équipe est à votre écoute.
+            </p>
+            <span class="contact-gold-mark" aria-hidden="true"></span>
+          </div>
+
+          <div class="contact-representative">
+            <div class="contact-representative-photo">
+              <img src="assets/img/dian.png"
+                   alt="Dyna Atangana, représentante de Dyna Immobilier"
+                   loading="lazy">
+            </div>
+            <div class="contact-representative-copy">
+              <strong>Dyna Atangana</strong>
+              <span>Représentante de l’agence<br>Dyna Immobilier.</span>
+            </div>
+          </div>
+
+          <h3 class="contact-details-title">NOS COORDONNÉES</h3>
+
+          <div class="contact-details">
+            <p><strong>Adresse postale :</strong> BP 486 Yaoundé</p>
+            <p><strong>Email :</strong> dyna.immobilier@hotmail.com</p>
+            <p><strong>Téléphone :</strong> +237 242 03 36 86</p>
+            <p><strong>GSM (Mobile) :</strong> 699.82.08.97</p>
+            <p><strong>Indicatif international :</strong> +237 (Cameroun)</p>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm">
+            <div class="contact-form-heading">
+              <span>ÉCHANGEONS ENSEMBLE</span>
+              <h3>Parlons de votre projet</h3>
+              <p>Remplissez le formulaire, notre équipe sera ravie de vous répondre.</p>
+            </div>
+            <div class="contact-fields">
+              <label class="contact-field">
+                <span>Nom complet<em>*</em></span>
+                <input type="text" name="name" placeholder="Votre nom" required>
+              </label>
+
+              <label class="contact-field">
+                <span>Email<em>*</em></span>
+                <input type="email" name="email" placeholder="Votre email" required>
+              </label>
+
+              <label class="contact-field">
+                <span>Téléphone<em>*</em></span>
+                <input type="tel" name="phone" placeholder="242.03.36.86" required>
+              </label>
+
+              <label class="contact-field">
+                <span>GSM (Mobile)</span>
+                <input type="tel" name="mobile" placeholder="699.82.08.97">
+              </label>
+
+              <label class="contact-field contact-message-field">
+                <span>Message<em>*</em></span>
+                <textarea name="message" placeholder="Votre message..." required></textarea>
+              </label>
+            </div>
+
+            <button class="contact-submit" type="submit">
+              <span class="contact-send-icon" aria-hidden="true">➤</span>
+              Envoyer le message
+            </button>
+            <p class="contact-form-note" id="contactFormNote" aria-live="polite">
+              Les champs marqués d’un * sont obligatoires.
+            </p>
+          </form>
+
+          <div class="contact-map">
+            <div class="contact-map-label">
+              <span class="contact-map-pin" aria-hidden="true">●</span>
+              <span>Retrouvez-nous à Yaoundé</span>
+            </div>
+            <iframe
+              title="Localisation de Dyna Immobilier à Yaoundé"
+              src="https://www.google.com/maps?q=Dyna%20Immobilier%20Yaounde%20Cameroon&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+   <footer class="site-footer" id="footer">
+    <div class="footer-main">
+      <div class="footer-brand-column">
+        <a class="footer-brand" href="#accueil" aria-label="Dyna Immobilier, accueil">
+          <span class="brand-house" aria-hidden="true">⌂</span>
+          <span class="brand-name">
+            <strong>Dyna Immobilier</strong>
+            <small>AGENCE IMMOBILIÈRE</small>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          Votre partenaire de confiance<br>
+          pour l’achat, la vente, la location<br>
+          et la gestion de biens immobiliers à<br>
+          Yaoundé et au Cameroun.
+        </p>
+      </div>
+
+      <nav class="footer-column" aria-label="Liens utiles">
+        <h2>LIENS UTILES</h2>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#biens">Nos biens</a></li>
+          <li><a href="#categories">Catégories</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-column" aria-label="Catégories">
+        <h2>CATÉGORIES</h2>
+        <ul>
+          <li><a href="#appartements">Appartements</a></li>
+          <li><a href="#bonnes-affaires">Bonnes affaires</a></li>
+          <li><a href="#bureaux">Bureaux</a></li>
+          <li><a href="#kribi">Kribi</a></li>
+          <li><a href="#meubles">Meublés</a></li>
+          <li><a href="#ventes">Ventes</a></li>
+          <li><a href="#villas">Villas</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-column footer-contact">
+        <h2>NOS COORDONNÉES</h2>
+        <address>
+          <p><strong>Adresse :</strong> BP 486 Yaoundé</p>
+          <p><strong>Email :</strong> <a href="mailto:dyna.immobilier@hotmail.com">dyna.immobilier@hotmail.com</a></p>
+          <p><strong>Téléphone :</strong> <a href="tel:+237242033686">+237 242 03 36 86</a></p>
+          <p><strong>GSM :</strong> <a href="tel:+237699820897">699.82.08.97</a></p>
+          <p><strong>Indicatif international :</strong> +237<br>(Cameroun)</p>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">© 2025 Dyna Immobilier. Tous droits réservés.</p>
+      <nav class="legal-links" aria-label="Informations légales">
+        <a href="#mentions-legales">Mentions légales</a>
+        <a href="#confidentialite">Politique de confidentialité</a>
+        <a href="#plan-du-site">Plan du site</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
